@@ -83,7 +83,7 @@ class Test3
 	  int roll1=2;
 	 double  mark1=59.50;
 	  System.out.println("my name="+name);
-	  System.out.println("my roll="+1);
+	  System.out.println("my roll="+roll);
 	  System.out.println("my mark="+mark);
 	   System.out.println("my name="+name1);
 	  System.out.println("my roll="+roll1);
@@ -103,7 +103,7 @@ class Student
 	int roll;
 	double mark;
 }
-class Opp1
+class Oop1
 {
 	public static void main(String arg[])
 	{
@@ -282,46 +282,6 @@ class Oop5
 
 here all student data same. 
 (1)solve take input from keyboard
-
-
-import java.util.*;
-class Student
-{
-	private String name;
-	private int roll;
-	 private double mark;
-	 void init()
-	 {
-	     Scanner sc=new Scanner(System.in);
-	     System.out.println("enter name roll and mark ");
-         name=sc.nextLine();
-         roll=sc.nextInt();
-         mark=sc.nextDouble();
-	 }
-	 void disp()
-	 {
-	     System.out.println("my name="+name);
-	     System.out.println("my roll="+roll);
-	     System.out.println("my mark="+mark);
-	 }
-}
-class Oop6
-{
-	public static void main(String arg[])
-	{
-	      Student s=new Student();
-	    
-	     s.init();
-	     s.disp();
-	       Student s1=new Student();
-	      s1.init();
-	      s1.disp();
-
-	}
-}
-
-
-
 
 
 (2)solve using argument
